@@ -36,6 +36,7 @@ class HomeScreen extends StatelessWidget {
           final sx = box.maxWidth / kFrameW;
           final sy = box.maxHeight / kFrameH;
           return Stack(
+            fit: StackFit.expand,
             children: [
               Positioned.fill(child: CustomPaint(painter: MapPainter())),
               Positioned(
